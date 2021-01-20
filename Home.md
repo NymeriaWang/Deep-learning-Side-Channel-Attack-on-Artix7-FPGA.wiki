@@ -7,3 +7,5 @@ In software implementations of AES, leakage is time-dependent and samples are le
 In side-channel attack, an attack point is a selected intermediate state which can be used to describe the power consumption. Unlike software implementations of AES, the switching activity is known to be the dominant fraction of the total power consumed by a CMOS device. This is why a common attack point for hardware implementations is the XORed value between the input and output of the last round. 
 
 
+![FPGA attack point](https://github.com/NymeriaWang/Deep-learning-Side-Channel-Attack-on-Artix7-FPGA/blob/main/pic/FPGA_attack_point.png)
+
